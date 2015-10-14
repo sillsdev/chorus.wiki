@@ -1,5 +1,7 @@
 # Welcome to the Chorus Hub download site.
 
+_Please note that this is a temporary location for downloading Chorus Hub. The permanent location will be [here](http://software.sil.org/ChorusHub). When the permanent location is up, this site will be taken down._
+
 Click this link to download the current installer for Chorus Hub:   
 [Chorus Hub v2.4.15](https://github.com/sillsdev/chorus/releases/download/chorus-hub/2.4.15/ChorusHubInstaller.msi)
   
