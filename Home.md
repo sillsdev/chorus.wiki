@@ -1,6 +1,6 @@
 # Welcome to the Chorus Hub download site.
 
-This page moved to [ChorusHub page](https://software.sil.org/chorushub/).
+This page moved to [ChorusHub](https://software.sil.org/chorushub/).
   
 Chorus Hub can provide Send/Receive services within a local area network. 
 To use Chorus Hub, one computer on your network needs to start the Chorus Hub program.  
